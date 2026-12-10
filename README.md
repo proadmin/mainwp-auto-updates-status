@@ -34,7 +34,7 @@ Version 1.1.0 renamed the plugin folder from `mainwp-auto-updates-status` to `au
 
 ## Building the zip
 
-Run `bin/build-zip.sh` to create `dist/auto-updates-status-for-mainwp.zip`. The zip contains the plugin, `LICENSE.txt` and both guides (in `docs/`).
+Run `bin/build-zip.sh` to create `dist/auto-updates-status-for-mainwp-<version>.zip` (for example `auto-updates-status-for-mainwp-1.1.1.zip`). The folder inside the zip is always `auto-updates-status-for-mainwp`, so WordPress updates the existing plugin. The zip contains the plugin, `LICENSE.txt` and both guides (in `docs/`).
 
 ## How it works
 
