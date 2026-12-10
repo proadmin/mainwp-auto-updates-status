@@ -3,7 +3,7 @@
  * Plugin Name: Auto Updates Status for MainWP
  * Plugin URI:  https://github.com/proadmin/mainwp-auto-updates-status
  * Description: Adds an Auto Updates widget to the MainWP Operations dashboard showing the status, schedule, live progress and run history of MainWP's Advanced Automatic Updates.
- * Version:     1.1.0
+ * Version:     1.1.1
  * Author:      ProAdmin
  * Author URI:  https://proadmin.com
  * Requires at least: 6.2
@@ -27,7 +27,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'MAINWP_AUS_VERSION', '1.1.0' );
+define( 'MAINWP_AUS_VERSION', '1.1.1' );
 define( 'MAINWP_AUS_DB_VERSION', '1.1' );
 define( 'MAINWP_AUS_FILE', __FILE__ );
 define( 'MAINWP_AUS_DIR', plugin_dir_path( __FILE__ ) );

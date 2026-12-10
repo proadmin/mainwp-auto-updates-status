@@ -4,7 +4,7 @@ Tags: mainwp, auto updates, automatic updates, dashboard widget, update history
 Requires at least: 6.2
 Requires PHP: 7.4
 Tested up to: 7.2
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -49,6 +49,9 @@ Tested with MainWP Dashboard 6.3.
 
 == Changelog ==
 
+= 1.1.1 =
+* Tested up to WordPress 7.2.
+
 = 1.1.0 =
 * Renamed from "MainWP Auto Updates Status Extension" to "Auto Updates Status for MainWP" to meet the WordPress.org plugin naming guidelines. The plugin folder and text domain are now auto-updates-status-for-mainwp.
 * The plugin now declares MainWP Dashboard as a required plugin (WordPress 6.5+).
@@ -78,6 +81,9 @@ Tested with MainWP Dashboard 6.3.
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.1.1 =
+Confirms compatibility with WordPress 7.2. No functional changes.
 
 = 1.1.0 =
 The plugin folder has a new name. To keep your history, deactivate the old "MainWP Auto Updates Status Extension" and remove its folder (wp-content/plugins/mainwp-auto-updates-status) by FTP or your host's file manager. Do not use Delete on the Plugins page, because that erases the history. Then install and activate this version.
